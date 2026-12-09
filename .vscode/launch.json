@@ -11,7 +11,8 @@
             "skipFiles": [
                 "<node_internals>/**"
             ],
-            "sourceMaps": true,            "program": "${workspaceFolder}\\out\\src\\main.js",
+            "sourceMaps": true,
+            "program": "${workspaceFolder}\\out\\src\\main.js",
             "outFiles": [
                 "${workspaceFolder}/**/*.js"
             ]

@@ -7,9 +7,9 @@ You can find detailed documentation in the [Wiki](https://github.com/Tools4ever-
 
 First install [Visual Code](https://code.visualstudio.com/download)
 
-Next install the latest 18.x release of [node](https://nodejs.org/en/about/previous-releases#looking-for-latest-release-of-a-version-branch)
+Next install [node](https://nodejs.org/) version 26 or later
 
-Open the project folder in Visual Code and run `npm i`` in a terminal window
+Open the project folder in Visual Code and run `npm i` in a terminal window
 
 ```bash
 npm i
@@ -20,6 +20,8 @@ npm i
 Start NIM and download the nim references file, place this nim.ts file in the src directory.
 
 Create a config.json (according to the options in the config.sample.json file)
+
+To send the requests through a proxy (for example Fiddler), keep the `proxy` block in config.json, remove it if you don't want to use a proxy. It is used for both http and https requests and applies to all requests made by the process.
 
 In the script.ts you can write your own script functions, some examples are provided.
 Use the build task to build the output files to be able to debug your code.

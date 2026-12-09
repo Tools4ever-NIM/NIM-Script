@@ -2,18 +2,19 @@
   "name": "NIM-Script",
   "version": "1.1",
   "description": "The most basic framework to develop and debug NIM scripts",
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
     "build": "tsc --build",
     "clean": "tsc --build --clean"
   },
   "dependencies": {
-    "axios": "^1.21.0",
-    "axios-cookiejar-support": "^7.0.0",
     "tough-cookie": "^6.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
     "eslint-config-love": "^158.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   }
 }

@@ -15,8 +15,7 @@ export default [
     files: ['src/**/*.ts'],
     languageOptions: {
       parserOptions: {
-        parser: '@typescript-eslint/parser',
-        project: 'tsconfig.json'
+        parser: '@typescript-eslint/parser'
       }
     },
     rules: {
